@@ -2,14 +2,14 @@
   --color-bg-start: #f4f7f2;
   --color-bg-end: #e5ede0;
   --color-primary: #6ac333;
-  --color-primary-dark: #629143;
+  --color-primary-dark: #6ea14c;
   --color-primary-light: #a6e07c;
   --color-accent-soft: #eaf2e6;
   --color-surface: rgba(255, 255, 255, 0.92);
   --color-surface-hover: #ffffff;
   --color-border: rgba(74, 107, 53, 0.16);
   --color-text-main: #212c1b;
-  --color-text-muted: #56644f;
+  --color-text-muted: #43563a;
   --color-text-light: #ffffff;
   --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --shadow-sm: 0 4px 12px rgba(113, 162, 83, 0.05);
